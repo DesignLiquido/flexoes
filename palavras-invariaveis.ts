@@ -1,6 +1,16 @@
-export const palavrasInvariaveis = [
+export const palavrasInvariaveis: string[] = [
+    "atlas",
+    "bônus",
+    "cais",
+    "clímax",
     "grátis",
     "lápis",
+    "oásis",
     "ônibus",
+    "ônus",
+    "pírex",
+    "status",
+    "tênis",
+    "tórax",
     "vírus",
-]
+];
